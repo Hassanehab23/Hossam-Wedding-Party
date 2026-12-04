@@ -74,7 +74,7 @@ export default function RsvpSection({ guestSide }) {
         </p>
 
         {isSubmitted ? (
-          <div className="py-12 px-6 rounded-[2rem] bg-current/3 border border-current/10 text-center backdrop-blur-md animate-fade-in">
+          <div className="py-12 px-6 rounded-4xl bg-current/3 border border-current/10 text-center backdrop-blur-md animate-fade-in">
             <div className="w-16 h-16 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-2xl mx-auto mb-4 shadow-lg">
               ✓
             </div>

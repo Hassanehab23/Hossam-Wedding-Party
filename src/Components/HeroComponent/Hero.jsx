@@ -99,7 +99,7 @@ export default function Hero({ guestSide }) {
           <span>•</span>
           <span>Qalyubia, Egypt</span>
           <span>•</span>
-          <span>7:00 PM</span>
+          <span>6:00 PM</span>
         </div>
 
       </div>

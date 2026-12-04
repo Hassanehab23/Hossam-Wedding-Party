@@ -4,12 +4,13 @@ import Hero from "./Components/HeroComponent/Hero";
 import CountdownSection from "./Components/CountdownComponent/Countdown";
 import DateSection from "./Components/DateComponent/Date";
 import VenueSection from "./Components/VenueComponent/Venue";
-// import RsvpSection from "./Components/RsvpComponent/Rsvp";
 import WishesSection from "./Components/WishesComponent/Wishes";
 import Footer from "./Components/FooterComponent/Footer";
 import WelcomeModal from "./Components/WelcomeModalComponent/WelcomeModal";
 import GallerySection from './Components/GallaryComponent/Gallary';
 import MusicPlayer from './Components/MusicPlayerComponent/MusicPlayer';
+import AutoScrollButton from './Components/AutoScrollComponent/AutoScroll';
+import RsvpSection from './Components/RsvpComponent/Rsvp';
 import "./index.css";
 
 function App() {
@@ -32,7 +33,7 @@ function App() {
       {!isOpen && (
         <WelcomeModal onOpenInvitation={handleOpenInvitation} />
       )}
-
+ 
       {isOpen && (
         <>
           {/* مشغل الموسيقى (يظهر ويفعل الأغنية بمجرد فتح الدعوة) */}
@@ -48,13 +49,12 @@ function App() {
             <span>←</span>
             <span>Switch Side</span>
           </button>
-          
+          {/* <AutoScrollButton/> */}
           <Hero guestSide={guestSide} />
           <CountdownSection guestSide={guestSide} />
           <DateSection guestSide={guestSide} />
           <VenueSection guestSide={guestSide} />
           <GallerySection guestSide={guestSide} />
-          {/* <RsvpSection guestSide={guestSide} /> تم تفعيل قسم الحضور وربطه بواتساب */}
           <WishesSection guestSide={guestSide} />
           <Footer guestSide={guestSide} />
         </>

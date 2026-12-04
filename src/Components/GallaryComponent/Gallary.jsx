@@ -51,7 +51,7 @@ export default function GallerySection({ guestSide }) {
             <div
               key={photo.id}
               onClick={() => setSelectedImage(photo.url)}
-              className={`group relative h-80 sm:h-96 rounded-[2rem] overflow-hidden border ${theme.cardBorder} bg-black/40 backdrop-blur-md shadow-xl cursor-pointer transition-all duration-500 hover:-translate-y-1.5 hover:shadow-2xl flex items-center justify-center p-4 ${
+              className={`group relative h-80 sm:h-96 rounded-4xl overflow-hidden border ${theme.cardBorder} bg-black/40 backdrop-blur-md shadow-xl cursor-pointer transition-all duration-500 hover:-translate-y-1.5 hover:shadow-2xl flex items-center justify-center p-4 ${
                 index === 0 || index === 3 ? 'md:col-span-2' : 'md:col-span-1'
               }`}
             >
